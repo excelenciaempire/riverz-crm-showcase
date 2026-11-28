@@ -70,7 +70,7 @@ SHA-256: `3398a20a3726f36855f081de36cd912ddf31fd846a56b8803fbde6e60dc45f79`
 
 November 2, 2026 app-review test; English/light. The messages explicitly identify a manual support test with the account owner.
 
-Original profile-ui-preflight.png; no caption overlay, customer number, email or third-party conversation is visible. The inbox/contact foundation is inherited from wacrm; this is not evidence of an AI-generated reply.
+Original profile-ui-preflight.png; no caption overlay, customer number, email or third-party conversation is visible. The inbox/contact foundation is inherited from the open-source CRM base; this is not evidence of an AI-generated reply.
 
 SHA-256: `dcb4393d9a6d711ad94bd34f3ea0975fcadc030e661fe9a3f63739fe24c53af6`
 
