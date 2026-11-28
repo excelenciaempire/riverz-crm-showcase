@@ -1,8 +1,8 @@
 # Riverz CRM engineering
 
-## Extending wacrm
+## Extending the CRM foundation
 
-The [wacrm](https://github.com/ArnasDon/wacrm) foundation supplies the core CRM. My extensions focus on commerce assistance, merchant knowledge, onboarding, integrations and recovery.
+An open-source CRM foundation supplies the core CRM. My extensions focus on commerce assistance, merchant knowledge, onboarding, integrations and recovery.
 
 ## Account-specific facts
 
