@@ -1,6 +1,6 @@
 # Riverz CRM: product and implementation map
 
-Riverz CRM extends [wacrm](https://github.com/ArnasDon/wacrm). The inherited inbox, contacts, pipelines, campaigns and automation foundation remain credited to that project. This map adds the commerce and operations scope visible in the reviewed Riverz implementation.
+Riverz CRM is built on an open-source CRM foundation. The inbox, contacts, pipelines, campaigns and automation engine come from that foundation. This map adds the commerce and operations scope visible in the reviewed Riverz implementation.
 
 | Area | Work represented |
 | --- | --- |
