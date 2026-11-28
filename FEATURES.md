@@ -1,6 +1,6 @@
 # Feature tour
 
-The tour follows the catalog, channels and merchant setup. Shared CRM foundations remain credited to wacrm.
+The tour follows the catalog, channels and merchant setup. The shared CRM features come from an open-source foundation.
 
 [Overview](README.md) · [Capture provenance](SCREENSHOTS.md)
 
@@ -73,7 +73,7 @@ Review workspace setup and the dashboard entry point.
 | Area | Coverage boundary |
 | --- | --- |
 | Product knowledge, media readiness and merchant-specific AI assistance | The catalog is pictured; a completed AI sales conversation and all readiness controls are not pictured. |
-| Inbox, contacts, automations and campaigns | Inbox/contact context and automation templates are pictured. Their shared foundation comes from [wacrm](https://github.com/ArnasDon/wacrm). Campaign sends and pipeline outcomes are not pictured. |
+| Inbox, contacts, automations and campaigns | Inbox/contact context and automation templates are pictured. Their shared foundation comes from an open-source CRM. Campaign sends and pipeline outcomes are not pictured. |
 | Store orders, logistics, returns and human handoff | Implementation is described in [Capabilities](CAPABILITIES.md) and [Engineering](ENGINEERING.md); no private order or operational receipt is published. |
 | Dealers and Ventas adaptations | They remain adaptations of this product in [Variants](VARIANTS.md); no duplicate product case or separate capture set is claimed. |
 
