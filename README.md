@@ -2,7 +2,7 @@
 
 **WhatsApp commerce workflows with merchant-specific AI assistance.**
 
-[Feature tour](FEATURES.md) · [Product map](CAPABILITIES.md) · [Engineering](ENGINEERING.md) · [CRM adaptations](VARIANTS.md) · [wacrm foundation](https://github.com/ArnasDon/wacrm) · [Contact](https://github.com/excelenciaempire/riverz-showcase/issues/new?title=Professional%20inquiry)
+[Feature tour](FEATURES.md) · [Product map](CAPABILITIES.md) · [Engineering](ENGINEERING.md) · [CRM adaptations](VARIANTS.md) · [Contact](https://github.com/excelenciaempire/riverz-showcase/issues/new?title=Professional%20inquiry)
 
 Riverz CRM connects customer conversations with the merchant's products, offers, images, delivery conditions and support policies.
 
@@ -36,7 +36,7 @@ Read a conversation alongside the contact profile, tags and notes.
 
 ## My contribution
 
-I extend the open-source **wacrm** foundation by Arnas Donauskas with merchant-specific assistant behavior, product knowledge and media handling, onboarding, integration recovery and human handoff. The original inbox, contacts, pipelines, campaigns and automation foundation belong to wacrm.
+Riverz CRM is built on an open-source CRM foundation, which provides the inbox, contacts, pipelines, campaigns and automation engine. On top of it I built what turns it into a sales tool for online stores: assistants that answer from each merchant's products and policies, product media, onboarding, integration recovery and handoff to a person.
 
 The commerce work covers product questions, quantity and offer context, customer support, explicit order intent and requests for human assistance. Business facts remain scoped to the merchant.
 
