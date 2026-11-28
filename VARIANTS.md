@@ -1,6 +1,6 @@
 # Riverz CRM product family
 
-The ecommerce product and its sales adaptations share the [wacrm](https://github.com/ArnasDon/wacrm) foundation and Riverz extensions. The main commerce case covers merchant products, offers, delivery and customer support. The variants below adapt that same foundation to other business contexts.
+The ecommerce product and its sales adaptations share the same open-source CRM foundation and Riverz extensions. The main commerce case covers merchant products, offers, delivery and customer support. The variants below adapt that same foundation to other business contexts.
 
 ## Riverz Dealers
 
@@ -12,6 +12,6 @@ An internal SaaS-sales adaptation for qualification, nurturing, appointment sett
 
 ## Shared implementation
 
-TypeScript, React and Next.js, using the CRM/wacrm foundation. Reusable conversation behavior stays separate from business-specific catalogs, prices, identities and credentials. Source repositories remain private; this case makes no measured-sales claim.
+TypeScript, React and Next.js, using the shared CRM foundation. Reusable conversation behavior stays separate from business-specific catalogs, prices, identities and credentials. Source repositories remain private; this case makes no measured-sales claim.
 
 [Main case](README.md) · [Engineering](ENGINEERING.md)
